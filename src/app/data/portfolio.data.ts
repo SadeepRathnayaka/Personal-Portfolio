@@ -16,7 +16,7 @@ export const PORTFOLIO: PortfolioData = {
       'Human-Robot Interaction',
     ],
     image: 'assets/images/Profile Image HD.png',
-    cvUrl: 'assets/cv/Sadeep_Rathnayaka_CV.pdf',
+    cvUrl: 'assets/cv/Sadeep_Madhushan_CV.pdf',
     socialLinks: [
       {
         label: 'LinkedIn',
@@ -38,7 +38,7 @@ export const PORTFOLIO: PortfolioData = {
       },
       {
         label: 'CV',
-        url: 'assets/cv/Sadeep_Rathnayaka_CV.pdf',
+        url: 'assets/cv/Sadeep_Madhushan_CV.pdf',
         icon: 'bx bx-file',
         variant: 'cv',
       },
